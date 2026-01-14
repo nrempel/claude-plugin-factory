@@ -1,0 +1,13 @@
+{
+  "name": "plugin-factory",
+  "version": "1.0.0",
+  "description": "Create Claude Code plugins, skills, agents, and hooks",
+  "author": {
+    "name": "Nick Rempel",
+    "email": "nbrempel@gmail.com",
+    "url": "https://nrempel.com"
+  },
+  "repository": "https://github.com/nrempel/claude-plugin-factory",
+  "license": "MIT",
+  "keywords": ["plugin", "scaffold", "generator", "skills", "agents", "hooks"]
+}
